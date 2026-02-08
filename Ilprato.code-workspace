@@ -1,0 +1,37 @@
+{
+	"folders": [
+		{
+			"path": "Ilprato"
+		},
+		{
+			"path": "CRUD_LOOV"
+		},
+		{
+			"path": "ilpratonuevo_loov"
+		},
+		{
+			"path": "IItrimestre"
+		},
+		{
+			"path": "trabajofinal"
+		},
+		{
+			"path": "finalde0"
+		},
+		{
+			"path": "henry"
+		},
+		{
+			"path": "trabajosHenryJuan"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "finalde0",
+		"liveServer.settings.root": ""
+	},
+	"extensions": {
+		"recommendations": [
+			"ritwickdey.liveserver"
+		]
+	}
+}
